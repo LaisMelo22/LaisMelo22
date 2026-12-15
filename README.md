@@ -28,7 +28,7 @@ Graduanda em **Ciência da Computação** pela **Universidade Federal de Alagoas
 | Área | Repositório | Destaques Técnicos |
 | :--- | :--- | :--- |
 | **Business Intelligence** | [**Power-BI**](https://github.com/LaisMelo22/Power-BI) | Dashboards interativos, ETL com Power Query (M), medidas DAX e prototipação no Figma. |
-| **Data Science & ML** | [**Analise-Incentivos-Fiscais-IRPJ**](https://github.com/LaisMelo22/Analise-Incentivos-Fiscais-IRPJ) | Análise exploratória, clusterização não supervisionada (`K-Means` + `PCA`) e projeção polinomial. |
+| **Data Science & ML** | [**Analise-Incentivos-Fiscais-IRPJ**](https://github.com/LaisMelo22/Analise-Incentivos-Fiscais-IRPJ-ML) | Análise exploratória, clusterização não supervisionada (`K-Means` + `PCA`) e projeção polinomial. |
 | **Python & Automação** | [**Python-Projetos-e-Automacoes**](https://github.com/LaisMelo22/Python-Projetos-e-Automacoes) | Aplicações desktop (`Tkinter` + `SQLite`), triagem automatizada via CLI e automação de diretórios. |
 
 ---
