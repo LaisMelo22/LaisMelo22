@@ -13,7 +13,7 @@ Graduanda em **Ciência da Computação** pela **Universidade Federal de Alagoas
   <a href="https://github.com/LaisMelo22/Power-BI" target="_blank" title="Ver dashboards em Power BI">
     <img align="center" alt="Power BI" height="45" width="55" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg">
   </a>
-  <a href="https://github.com/LaisMelo22/Analise-Incentivos-Fiscais-IRPJ" target="_blank" title="Ver projetos de Data Science e Machine Learning">
+  <a href="https://github.com/LaisMelo22/Analise-Incentivos-Fiscais-IRPJ-ML" target="_blank" title="Ver projetos de Data Science e Machine Learning">
     <img align="center" alt="Pandas e Data Science" height="45" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
   </a>
   <a href="https://github.com/LaisMelo22/Python-Projetos-e-Automacoes" target="_blank" title="Banco de Dados SQLite">
