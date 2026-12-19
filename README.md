@@ -19,7 +19,17 @@ Graduanda em **Ciência da Computação** pela **Universidade Federal de Alagoas
   <a href="https://github.com/LaisMelo22/Python-Projetos-e-Automacoes" target="_blank" title="Banco de Dados SQLite">
     <img align="center" alt="SQLite" height="45" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg">
   </a>
+  <!-- Ícone do Streamlit -> link para o llm-evaluator -->
+<a href="https://github.com/LaisMelo22/llm-evaluator">
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit - LLM Evaluator" width="40" height="40" />
+</a>
+
+<!-- Ícone do n8n -> link para o automacao-triagem-atendimento-ia -->
+<a href="https://github.com/LaisMelo22/automacao-triagem-atendimento-ia">
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n - Automação e IA" width="40" height="40" />
+</a>
 </div>
+
 
 ---
 
